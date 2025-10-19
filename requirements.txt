@@ -1,0 +1,7 @@
+anthropic>=0.7.0
+pandas>=2.0.0
+python-dotenv>=1.0.0
+pathlib
+json
+os
+glob
